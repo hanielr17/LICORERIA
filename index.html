@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinos y Licores 1A - Reportes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Vinos y Licores 1A - Generación de Reportes</header>
+
+<div class="container">
+    <h2>Reportes del Sistema</h2>
+
+    <!-- RF18 -->
+    <div class="section">
+        <div class="section-title">RF18 - Reporte de Productos Más Vendidos</div>
+
+        <div class="date-range">
+            <label>Rango de Fechas:</label>
+            <input type="date">
+            <input type="date">
+        </div>
+
+        <table>
+            <tr>
+                <th class="blue">Consultar</th>
+                <th class="blue">Generar</th>
+            </tr>
+            <tr>
+                <td>Subcategoría</td>
+                <td>Rango de fechas</td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th>ID_Producto</th>
+                <th>Nombre del producto</th>
+                <th>Cantidad vendida</th>
+                <th>Ingresos generados</th>
+            </tr>
+            <tr>
+                <td>001</td>
+                <td>Ejemplo A</td>
+                <td>120</td>
+                <td>$850.000</td>
+            </tr>
+        </table>
+
+        <button class="btn">Generar Reporte</button>
+    </div>
+
+    <!-- RF19 -->
+    <div class="section">
+        <div class="section-title">RF19 - Reporte de Productos Menos Vendidos</div>
+
+        <div class="date-range">
+            <label>Rango de Fechas:</label>
+            <input type="date">
+            <input type="date">
+        </div>
+
+        <table>
+            <tr>
+                <th class="blue">Consultar</th>
+                <th class="blue">Generar</th>
+            </tr>
+            <tr>
+                <td>Subcategoría</td>
+                <td>Rango de fechas</td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th>ID_Producto</th>
+                <th>Nombre del producto</th>
+                <th>Cantidad vendida</th>
+                <th>Ingresos generados</th>
+            </tr>
+            <tr>
+                <td>010</td>
+                <td>Ejemplo B</td>
+                <td>12</td>
+                <td>$62.000</td>
+            </tr>
+        </table>
+
+        <button class="btn">Generar Reporte</button>
+    </div>
+
+</div>
+
+</body>
+</html>
